@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Awax</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script type="text/javascript">
+        window.onload = function() {
+    const menuMobile = document.querySelector(".menumobile");
+    const menuUl = document.querySelector(".menu ul");
+
+    menuMobile.addEventListener("click", function() {
+        if (menuUl.style.display === "flex") {
+            menuUl.style.display = "none";
+        } else {
+            menuUl.style.display = "flex";
+        }
+    });
+
+    window.addEventListener("resize", function() {
+        if (window.innerWidth > 680) {
+            menuUl.style.display = "flex";
+        } else {
+            menuUl.style.display = "none";
+        }
+    });
+};
+    </script>
+
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                
+            </div>
+
+            <nav>
+                <div class="menu">
+                    <ul>
+                        <li class="active"><a href="">HOME</a></li>
+                        <li><a href="">ABOUT US</a></li>
+                        <li><a href="">SERVICES</a></li>
+                        <li><a href="">OUR PROJECTS</a></li>
+                        <li><a href="">OUR TEAM</a></li>
+                        <li><a href="">HAPPY CLIENTS</a></li>
+                        <li><a href="">PRICE</a></li>
+                        <li><a href="">SOME FACTS</a></li>
+                        <li><a href="">CONTACT US</a></li>
+                    </ul>
+                </div>
+            </nav>
+
+            <div class="menumobile">
+                    <img src="assets/images/hamburger-menu-icon-png-29.jpg" width="128" height="128">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="banner">
+                <div class="slides" style="margin-left: 0;">
+                    <div class="slide">
+                        <div class="conteudoslide1">
+                            <h1>
+                                DESIGN IS ABOUT <br><span>COMMUNICATION</span>
+                            </h1>
+
+                            <h2>CALL US: (74) 99918 - 8851</h2>
+
+                            <a href="#">
+                                <button>GET IN TOUCH!</button>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="conteudoslide1">
+                            <h1>
+                                DESIGN IS ABOUT <br><span>TESTE</span>
+                            </h1>
+
+                            <h2>CALL US: (74) 99918 - 8851</h2>
+
+                            <a href="#">
+                                <button>GET IN TOUCH!</button>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="conteudoslide1">
+                            <h1>
+                                DESIGN IS ABOUT <br><span>ALGO</span>
+                            </h1>
+
+                            <h2>CALL US: (74) 99918 - 8851</h2>
+
+                            <a href="#">
+                                <button>GET IN TOUCH!</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slidepointer">
+                    <div class="pointer active"></div>
+                    <div class="pointer"></div>
+                    <div class="pointer"></div>
+                </div>
+        </section>
+
+        <section class="default light">
+            <div class="sectiontitle">About us</div>
+            <div class="sectiondesc">who he are?</div>
+            <div class="sectionbody">
+                <div class="aboutus">
+                    <div class="conteudo1">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis vitae, doloremque suscipit itaque nulla, expedita aliquam tempore reiciendis molestiae ad eos quo architecto adipisci voluptatum assumenda nostrum optio dolores in.lorem Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumenda aperiam vitae modi debitis repudiandae beatae quo, nisi consequatur tempora officia obcaecati esse quod, sit incidunt explicabo perspiciatis rem, nam omnis?</p>
+
+                        <a href="#">
+                            <button>Learn More</button>
+                        </a>
+                    </div>
+                    <div class="conteudo2">
+                        <img src="media/foto4.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="default dark">
+            <div class="sectiontitle">Services</div>
+            <div class="sectiondesc">SERVICES THAT WE PROVIDE</div>
+            <div class="sectionbody">
+                <div class="sectionservices">
+                    <div class="service1">
+                        <img src="assets/images/estrela.png" alt="estrela">
+
+                        <h1>MODERN DESIGN</h1>
+
+                        <p>Prasent metus urna. fegiata placerat elemtum</p>
+                    </div>
+                    <div class="service2">
+                        <img src="assets/images/medalha.png" alt="">
+
+                        <h1>HIGH QUALITY <br>DESIGN</h1>
+
+                        <p>Prasent metus urna. fegiata placerat elemtum</p>
+                    </div>
+                    <div class="service3">
+                        <img src="assets/images/relogio.png" alt="">
+
+                        <h1>REGULAR <br>DESIGN</h1>
+
+                        <p>Prasent metus urna. fegiata placerat elemtum</p>
+                    </div>
+                    <div class="service4">
+                        <img src="assets/images/balao.png" alt="">
+
+                        <h1>FAST AND FREE <br>SUPPORT</h1>
+
+                        <p>Prasent metus urna. fegiata placerat elemtum</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="default light">
+            <div class="ourprojects">
+                <div class="sectiontitle">
+                    <h1>OUR PROJECTS</h1>
+                </div>
+                <div class="sectiondesc">WHAT WE CREAT</div>
+                <div class="sectionbody">
+                    <div class="menuprojects">
+                        <div class="linkprojects">
+                            <ul>
+                                <li>ALL</li>
+                                <li class="active">PHOTOS</li>
+                                <li>BRANDING</li>
+                                <li>ADVERTS</li>
+                                <li>DEVELOPMENT</li>
+                                <li>MISC</li>
+                            </ul>
+                        </div>
+
+                        <div class="sectiongaleria">
+                            <div class="foto">
+                                <div class="fotorea">
+                                    <div class="fotoinfo">
+                                        <h5>ABOUT</h5>
+
+                                        <P>Lorem ipsum dolor sit amet, consectetur </P>
+                                    </div>
+
+                                    <img src="media/foto1.jpg" alt="">
+                                </div>
+                            </div>
+
+                             <div class="foto">
+                                <div class="fotorea">
+                                    <div class="fotoinfo">
+                                        <h5>ABOUT</h5>
+
+                                        <P>Lorem ipsum dolor sit amet, consectetur </P>
+                                    </div>
+
+                                    <img src="media/foto2.jpg" alt="">
+                                </div>
+                            </div>
+
+                             <div class="foto">
+                                <div class="fotorea">
+                                    <div class="fotoinfo">
+                                        <h5>ABOUT</h5>
+
+                                        <P>Lorem ipsum dolor sit amet, consectetur </P>
+                                    </div>
+
+                                    <img src="media/foto3.jpg" alt="">
+                                </div>
+                            </div>
+
+                             <div class="foto">
+                                <div class="fotorea">
+                                    <div class="fotoinfo">
+                                        <h5>ABOUT</h5>
+
+                                        <P>Lorem ipsum dolor sit amet, consectetur </P>
+                                    </div>
+                                    <img src="media/foto4.jpg" alt="">
+                                </div>
+                            </div>
+
+                             <div class="foto">
+                                <div class="fotorea">
+                                    <div class="fotoinfo">
+                                        <h5>ABOUT</h5>
+
+                                        <P>Lorem ipsum dolor sit amet, consectetur </P>
+                                    </div>
+                                    <img src="media/foto5.jpg" alt="">
+                                </div>
+                            </div>
+
+                             <div class="foto">
+                                <div class="fotorea">
+                                    <div class="fotoinfo">
+                                       <h5>ABOUT</h5>
+
+                                        <P>Lorem ipsum dolor sit amet, consectetur </P>
+                                    </div>
+
+                                     <img src="media/foto6.jpg" alt="">
+                                </div>
+                            </div>
+
+                             <div class="foto">
+                                <div class="fotorea">
+                                    <div class="fotoinfo">
+                                       <h5>ABOUT</h5>
+
+                                        <P>Lorem ipsum dolor sit amet, consectetur </P>
+                                    </div>
+
+                                     <img src="media/foto7.jpg" alt="">
+                                </div>
+                            </div>
+
+                             <div class="foto">
+                                <div class="fotorea">
+                                    <div class="fotoinfo">
+                                        <h5>ABOUT</h5>
+
+                                        <P>Lorem ipsum dolor sit amet, consectetur </P>
+                                    </div>
+
+                                    <img src="media/foto2.jpg" alt="">
+                                </div>
+                            </div>
+
+                             <div class="foto">
+                                <div class="fotorea">
+                                    <div class="fotoinfo">
+                                        <h5>ABOUT</h5>
+
+                                        <P>Lorem ipsum dolor sit amet, consectetur </P>
+                                    </div>
+
+                                    <img src="media/foto9.jpg" alt="">
+                                </div>
+                            </div>
+
+                             <div class="foto">
+                                <div class="fotorea">
+                                    <div class="fotoinfo">
+                                        <h5>ABOUT</h5>
+
+                                        <P>Lorem ipsum dolor sit amet, consectetur </P>
+                                    </div>
+                                    <img src="media/foto7.jpg" alt="">
+                                </div>
+                            </div>
+
+                             <div class="foto">
+                                <div class="fotorea">
+                                    <div class="fotoinfo">
+                                        <h5>ABOUT</h5>
+
+                                        <P>Lorem ipsum dolor sit amet, consectetur </P>
+                                    </div>
+                                    <img src="media/foto7.jpg" alt="">
+                                </div>
+                            </div>
+
+                             <div class="foto">
+                                <div class="fotorea">
+                                    <div class="fotoinfo">
+                                        <h5>ABOUT</h5>
+
+                                        <P>Lorem ipsum dolor sit amet, consectetur </P>
+                                    </div>
+
+                                    <img src="media/foto3.jpg" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="button">
+                        <a href="">
+                            <button>MORE PROJECTS</button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="default dark bgteam">
+            <div class="sectionarea">
+                <div class="sectiontitle">OUR TEAM</div>
+                <div class="sectiondesc">OUR CO-WORKERS</div>
+                <div class="sectionbody">
+                    <div class="pessoas">
+                        <div class="pessoa">
+                            <div class="imgpessoa">
+                                <img src="media/homem1.png" alt="">
+                            </div>
+                            <div class="nomepessoa">
+                                <h1>MIKE SHILLER</h1>
+                            </div>
+                            <div class="descricaopessoa">
+                                <p>Master mind</p>
+                            </div>
+
+                            <div class="social">
+                                <a href=""><img src="assets/images/facebook.png" alt=""></a>
+                                <a href=""><img src="assets/images/linkedin.png" alt=""></a>
+                                <a href=""><img src="assets/images/googleplus.png" alt=""></a>
+                                <a href=""><img src="assets/images/pinterest.png" alt=""></a>
+                                <a href=""><img src="assets/images/twitter.png" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="pessoa">
+                            <div class="imgpessoa">
+                                <img src="media/mulher2.png" alt="">
+                            </div>
+                            <div class="nomepessoa">
+                                <h1>JANE DOE</h1>
+                            </div>
+                            <div class="descricaopessoa">
+                                <p>Creative head</p>
+                            </div>
+
+                            <div class="social">
+                                <a href=""><img src="assets/images/facebook.png" alt=""></a>
+                                <a href=""><img src="assets/images/linkedin.png" alt=""></a>
+                                <a href=""><img src="assets/images/googleplus.png" alt=""></a>
+                                <a href=""><img src="assets/images/pinterest.png" alt=""></a>
+                                <a href=""><img src="assets/images/twitter.png" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="pessoa">
+                            <div class="imgpessoa">
+                                <img src="media/mulher1.png" alt="">
+                            </div>
+                            <div class="nomepessoa">
+                                <h1>ANNA JOHNS</h1>
+                            </div>
+                            <div class="descricaopessoa">
+                                <p>Technical lead</p>
+                            </div>
+
+                            <div class="social">
+                                <a href=""><img src="assets/images/facebook.png" alt=""></a>
+                                <a href=""><img src="assets/images/linkedin.png" alt=""></a>
+                                <a href=""><img src="assets/images/googleplus.png" alt=""></a>
+                                <a href=""><img src="assets/images/pinterest.png" alt=""></a>
+                                <a href=""><img src="assets/images/twitter.png" alt=""></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="slidepointer">
+                    <div class="pointer active"></div>
+                    <div class="pointer"></div>
+                    <div class="pointer"></div>
+                </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="default light">
+            <div class="ourprojects">
+                <div class="sectiontitle">
+                    <h1>HAPPY CLIENTS</h1>
+                </div>
+                <div class="sectiondesc">CLIENT REVIEWS</div>
+                <div class="sectionbody">
+                    <div class="client">
+                        <img src="media/homem2.png" alt="">
+                    </div>
+
+                    <div class="nomepessoa">
+                        <h1>John Doe</h1>
+
+                        <p class="desc">Head of PR Departmenet</p>
+
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium magni tenetur, maxime assumenda expedita quam repellendus mollitia adipisci voluptate est laboriosam optio error labore aliquid aut eum eaque eos quasi.</p>
+
+                            <div class="slidepointer">
+                            <div class="pointer active"></div>
+                             <div class="pointer"></div>
+                            <div class="pointer"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="default light">
+            <div class="ourprojects">
+            <div class="sectionbody">   
+                <div class="empresas">
+                    <a href=""><img src="media/empresa1.png" alt=""></a>
+                    <a href=""><img src="media/empresa2.png" alt=""></a>
+                    <a href=""><img src="media/empresa3.png" alt=""></a>
+                    <a href=""><img src="media/empresa4.png" alt=""></a>
+                    <a href=""><img src="media/empresa5.png" alt=""></a>
+                    <a href=""><img src="media/empresa6.png" alt=""></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="default light">
+            <div class="ourprojects">
+                <div class="sectiontitle">
+                    <h1>PRICE</h1>
+                </div>
+                <div class="sectiondesc">PRICE TABLE</div>
+                <div class="sectionbody"> 
+
+                    <div class="tabela">
+                        <div class="tabelas">
+                            <div class="titletabela"><h1>EXPRESS</h1></div>
+                            <div class="price">
+                                <h1>$9.99</h1>
+                                <p>/Month</p>
+                            </div>
+                            <div class="beneficios">
+                                <p>Tracking issues</p>
+                                <p>Tracking issues</p>
+                                <p>Tracking issues</p>
+                                <p>Tracking issues</p>
+                            </div>
+
+                            <div class="buttontabela">
+                                <a href="">
+                                    CHOOSE
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="tabela">
+                        <div class="tabelas">
+                            <div class="titletabela"><h1>EXPRESS</h1></div>
+                            <div class="price">
+                                <h1>$9.99</h1>
+                                <p>/Month</p>
+                            </div>
+                            <div class="beneficios">
+                                <p>Tracking issues</p>
+                                <p>Tracking issues</p>
+                                <p>Tracking issues</p>
+                                <p>Tracking issues</p>
+                            </div>
+
+                            <div class="buttontabela">
+                                <a href="">
+                                    CHOOSE
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="tabela">
+                        <div class="tabelas">
+                            <div class="titletabela"><h1>EXPRESS</h1></div>
+                            <div class="price">
+                                <h1>$9.99</h1>
+                                <p>/Month</p>
+                            </div>
+                            <div class="beneficios">
+                                <p>Tracking issues</p>
+                                <p>Tracking issues</p>
+                                <p>Tracking issues</p>
+                                <p>Tracking issues</p>
+                            </div>
+
+                            <div class="buttontabela">
+                                <a href="">
+                                    CHOOSE
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="tabela">
+                        <div class="tabelas">
+                            <div class="titletabela"><h1>EXPRESS</h1></div>
+                            <div class="price">
+                                <h1>$9.99</h1>
+                                <p>/Month</p>
+                            </div>
+                            <div class="beneficios">
+                                <p>Tracking issues</p>
+                                <p>Tracking issues</p>
+                                <p>Tracking issues</p>
+                                <p>Tracking issues</p>
+                            </div>
+
+                            <div class="buttontabela">
+                                <a href="">
+                                    CHOOSE
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+        </section>
+
+        <section class="default light">
+            <div class="ourprojects">
+                <div class="sectiontitle">
+                    <h1>PREMIUM</h1>
+                </div>
+                <div class="sectiondesc">EVEN MORE FEATURES AVAILABLE</div>
+                <div class="sectionbody"> 
+                    <div class="flex">
+                        <div class="livros">
+                            <a href=""><img src="media/livros.png" alt=""></a>
+                        </div>
+                        <div class="livros2">
+                            <div class="conteudo">
+                                <div class="icone"><a href=""><img src="assets/images/check.png" alt=""></a>
+                                
+                                <h1>
+                                    FIRST FEATURE
+                                </h1>
+                            </div>
+
+                            <div class="paragrafo">
+                                 <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sapiente reiciendis, doloremque minima
+                                   <br> 
+                                -FEATURE ONE
+                                <br>
+                                -FEATURE TWO
+                                <br>
+                                -FEATURE THREE
+                                </p>
+                               </div>
+                        </div>
+
+                        <div class="conteudo">
+                                <div class="icone"><a href=""><img src="assets/images/check.png" alt=""></a>
+                                
+                                <h1>
+                                    SECOND FEATURE
+                                </h1>
+                            </div>
+
+                            <div class="paragrafo">
+                                 <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sapiente reiciendis, doloremque minim
+                            </div>
+                        </div>
+
+                        <div class="conteudo">
+                                <div class="icone"><a href=""><img src="assets/images/check.png" alt=""></a>
+                                
+                                <h1>
+                                    THIRD FEATURE
+                                </h1>
+                            </div>
+
+                            <div class="paragrafo">
+                                 <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sapiente reiciendis, doloremque minima
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                            <div class="slidepointer">
+                            <div class="pointer active"></div>
+                            <div class="pointer"></div>
+                            <div class="pointer"></div>
+
+            </div>
+        </section>
+
+        <section class="default dark">
+            <div class="sectiontitle">SOME FACTS</div>
+            <div class="sectiondesc">ABOUT OUR WORK</div>
+            <div class="sectionbody">
+                <div class="sectionservices">
+                    <div class="service1">
+                        <h2>1000</h2>
+
+                        <h1>DESIGN PROJECTS RELEASED</h1>
+
+                        <p>Donec tincidunt cursus</p>
+                    </div>
+                    <div class="service2">
+                        <h2>900</h2>
+
+                        <h1>PHOTOS</h1>
+
+                        <p>Morbi ex felis, tincidust sed hendrerit</p>
+                    </div>
+                    <div class="service3">
+                        <h2>500</h2>
+                        
+
+                        <h1>MARKETING IDEAS</h1>
+
+                        <p>Prasent metus urna. fegiata</p>
+                    </div>
+                    <div class="service4">
+                        <h2>100</h2>
+                        
+
+                        <h1>EXHIBITIONS</h1>
+
+                        <p>Lasrasent urna. fegiata placerat elemtum</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="default light">
+  <div class="sectiontitle">CONTACT US</div>
+  <div class="sectiondesc">OUR AGENCY LOCATED IN MELBOURNE, AUSTRALIA</div>
+
+  <div class="sectionbody">
+    <div class="form">
+      <form action="https://formspree.io/f/mknlbjza" method="POST" class="contactform">
+        <div class="form1">
+          <input type="text" id="name" name="name" placeholder="NOME" required>
+          <input type="email" id="email" name="EMAIL" placeholder="EMAIL" required>
+        </div>
+
+        <div class="form2">
+          <input type="text" id="subject" name="subject" placeholder="ASSUNTO" required>
+        </div>
+
+        <div class="form3">
+          <textarea id="message" name="message" placeholder="MENSAGEM" rows="5" required></textarea>
+        </div>
+
+        <button type="submit">Enviar Mensagem</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+    <section class="default dark">
+        <div class="sectionbody"> 
+            <div class="iconesfooter">
+                <div class="icones">
+                   <div class="social">
+                                <a href=""><img src="assets/images/facebook.png" alt=""></a>
+                                <a href=""><img src="assets/images/linkedin.png" alt=""></a>
+                                <a href=""><img src="assets/images/googleplus.png" alt=""></a>
+                                <a href=""><img src="assets/images/pinterest.png" alt=""></a>
+                                <a href=""><img src="assets/images/twitter.png" alt=""></a>
+                            </div>
+                </div>
+            </div>
+
+            <div class="msgfooter">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam quia veritatis aperiam voluptate officia perferendis assumenda incidunt necessitatibus nostrum non, ex quisquam odio libero beatae quam dolore animi suscipit doloribus.</p>
+            </div>
+        </div>
+    </section>
+</footer>
+    </main>
+</body>
+</html>

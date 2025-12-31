@@ -1,0 +1,1030 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap'); 
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Montserrat;
+    overflow-x: hidden;
+}
+
+.menumobile {
+        display: none;
+        z-index: 1000;
+        position: absolute;
+        top: 50px;
+        right: 25px;
+        cursor: pointer;
+        width: 80px;
+        height: 80px;
+        overflow: hidden;
+    }
+
+.container {
+    max-width: 1140px;
+    margin: auto;
+}
+
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+header {
+    height: 100px;
+    background-color: black;
+    color: white;
+}
+
+.logo {
+    height: 80px;
+    width: 80px;
+    background-color: rgb(255, 145, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    border-radius: 40px;
+}
+
+header .menu ul {
+   display: flex;
+   gap: 20px;
+   list-style-type: none;
+}
+
+
+header a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    border-bottom: 5px solid black;
+    height:100px;
+}
+
+.active a {
+    border-bottom: 5px solid #B28756;
+}
+
+.menu li a:hover {
+    border-bottom: 5px solid #B28756;
+    color: #CCC;
+}
+
+.banner {
+    height:calc(100vh - 100px);
+    background-color: #333;
+    background-image: url(../images/bg.jpg);
+    background-size: cover;
+    background-position: bottom;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.banner .slides {
+    width: 1000vw;
+    height: 100%;
+}
+
+.banner .slide {
+    width: 100vw;
+    height: 100%;
+    display: inline-block;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.banner .conteudoslide1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+}
+
+.banner .conteudoslide1 h1 {
+    font-weight: bold;
+    font-size:60px;
+}
+
+.banner .conteudoslide1 span {
+    color: #B28756;
+}
+
+a button{
+    margin-top: 30px;
+    width: 170px;
+    height: 60px;
+    background-color: #B28756;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+}
+
+.banner .slidepointer {
+    width: 100vw;
+    height: 20px;
+    position: absolute;
+    margin-top: -100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner .pointer {
+    width: 15px;
+    height: 15px;
+    border: 2px solid #B28756;
+    border-radius: 8px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.banner .pointer.active {
+    background-color: #B28756;
+}
+
+.default {
+    padding-bottom: 50px;
+    padding-top: 50px;
+}
+
+.default .sectiontitle, .sectiondesc {
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.default .sectionbody {
+    max-width: 1140px;
+    margin: auto;
+}
+
+.default .sectiontitle {
+    font-size: 25px;
+}
+
+.default .sectiondesc {
+    font-size: 12px;
+    color: #9c9c9cda;
+    margin-top: 10px;
+    margin-bottom: 40px;
+}
+
+.default.light {
+    background-color: #F7F7F7;
+}
+
+.default.light .sectiontitle {
+    color: black;
+}
+
+.default.dark {
+    background-color: black;
+}
+
+.default.dark .sectiontitle {
+    color: white;
+}
+
+.aboutus {
+    display: flex;
+    justify-content: space-between;
+}
+
+.aboutus .conteudo1 {
+    flex: 1;
+}
+
+.aboutus .conteudo2 {
+    width: 500px;
+}
+
+.aboutus .conteudo2 img {
+    width: 480px;
+    box-shadow: 0px 5px 10px #333;
+}
+
+.conteudo1 p {
+    margin-bottom: 40px;
+    line-height: 25px;
+}
+
+.sectionservices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    overflow: hidden;
+}
+
+.sectionservices .service1,
+.sectionservices .service2,
+.sectionservices .service3,
+.sectionservices .service4 {
+
+    width: 250px;
+    height: 250px;
+    border-left: 1px solid #999;
+    padding-top: 40px;
+    text-align: center;
+}
+
+.sectionservices .service4 {
+    border-right: 1px solid #999;
+}
+
+.service1 h1, .service2 h1, .service3 h1, .service4 h1 {
+    font-size: 18px;
+    text-transform: uppercase;
+    padding: 20px;
+}
+
+.service1 p, .service2 p, .service3 p, .service4 p {
+    margin-top: 10px;
+    font-size: 15px;
+    color: #9c9c9c;
+    line-height: 25px;
+}
+
+.menuprojects {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ourprojects .sectiontitle {
+    font-size: 15px;
+}
+
+.linkprojects ul {
+    display: flex;
+    justify-content: center;
+}
+
+.linkprojects {
+    border: 1px solid #999;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 5px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.linkprojects a {
+    display:flex;
+}
+
+.linkprojects ul li {
+    border-left: 1px solid #00000056;
+    border-bottom: 3px solid white;
+    padding: 12px 20px;        
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    color: #333;
+    font-size: 13px;
+    cursor: pointer;
+    text-align: center;
+    flex: 1 1 auto;
+    min-width: 100px;
+}
+
+.linkprojects li:first-child {
+    border-left: none;
+}
+
+.linkprojects ul li:hover,
+.linkprojects ul li.active  {
+    border-bottom: 3px solid #B28756;
+}
+
+.sectiongaleria {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1140px;
+    width: 100vw;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.foto {
+    width: 270px;
+}
+
+.fotorea {
+    margin: 15px;
+    width: 260px;
+    height: 180px;
+    transition: 0.3s ease;
+    overflow: hidden;
+}
+
+.fotorea:hover .fotoinfo {
+    display: flex;
+    transition: 0.3s;
+}
+
+.fotorea img {
+    width: inherit;
+    height: inherit;
+    display: block;
+}
+
+.fotoinfo {  
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+    width: inherit;
+    height: inherit;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.fotoinfo h5 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.fotoinfo h5, p {
+    margin-left: 20px;
+    width: 80%;
+    text-align: center;
+}
+
+.button {
+    justify-content: center;
+    display: flex;
+
+}
+
+.pessoas {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    justify-content: space-around;
+    gap: 30px;
+    flex: wrap;
+}
+
+.pessoas .pessoa {
+    width: 350px;
+    height: 400px;
+    background-color: white;
+}
+
+.pessoa {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: visible;
+    height: auto;
+    width: 320px;
+    padding-top: 20px;
+}
+
+.pessoa img {
+    margin-top: 0px;
+    height: auto;
+    display: block;
+    max-width: 100%;
+}
+
+.pessoa h1 {
+    font-size: 21px;
+    font-weight: 600;
+    margin-top: 20px;
+}
+
+.pessoa .descricaopessoa {
+    font-size: 15px;
+    text-align: center;
+    margin-top: 8px;
+    margin-right: 30px;
+    margin-bottom: 15px;
+    color: #333;
+    flex-wrap: nowrap;
+}
+
+.pessoa .social {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    overflow: visible;
+}
+
+.pessoa .social a {
+    background-color: #bebebe; /* combina com o tema */
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    transition: 0.3s ease;
+    overflow: hidden;
+}
+
+.pessoa .social a img {
+    width: 18px;
+    height: 18px;
+}
+
+.pessoa .social a:hover {
+    background-color: #d19a6d;
+    transform: scale(1.1);
+}
+
+.bgteam {
+    background-image: url(../images/bg.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 0;
+    overflow: hidden;
+}
+
+.sectionarea {
+    background-color: rgba(0, 0, 0, 0.664);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    height: auto;
+}
+
+.sectionbody .slidepointer {
+    margin-top: 50px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.sectionbody .pointer {
+    width: 15px;
+    height: 15px;
+    border: 2px solid #B28756;
+    border-radius: 8px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.sectionbody .pointer.active {
+    background-color: #B28756;
+}
+
+.ourprojects .client {
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.nomepessoa {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.ourprojects .nomepessoa h1{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.ourprojects .nomepessoa .desc {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    color: #999;
+}
+
+.ourprojects .nomepessoa p {
+    margin-top: 30px;
+    color: #333;
+    font-size: 18px;
+    line-height: 25px;
+    width: auto;
+    max-width: 1000px;
+}
+
+.empresas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    gap: 100px;
+}
+
+.tabela {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tabela .tabelas {
+    flex-direction: row;
+    width: 250px;
+    height: 400px;
+    margin: 20px;
+}
+
+.tabela .tabelas .titletabela h1 {
+    font-size: 22px;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: 500;
+}
+
+.tabela .tabelas .price h1 {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.tabela .tabelas .price p {
+    font-size: 18px;
+    color: #333;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.tabela .tabelas .beneficios p {
+    margin-top: 25px;
+    font-weight: 500;
+}
+
+.tabela .tabelas .buttontabela {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tabela .tabelas .buttontabela a{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    padding: 15px;
+    width: 150px;
+    border-radius: 50px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.flex {
+    display: flex;
+}
+
+.livros {
+    width: 50%;
+}
+
+.livros img {
+    height: auto;
+    width: auto;
+}
+
+.livros2 {
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.icone {
+    display: flex;
+}
+
+.livros2 h1 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    margin-left: 20px;
+}
+
+.livros2 p {
+    text-align: left;
+    font-size: 20px;
+    color: #333;
+    line-height: 30px;
+    margin-left: 50px;
+}
+
+.conteudo {
+    margin-top: 30px;
+}
+
+.sectionservices h2 {
+    color: #B28756;
+    overflow: hidden;
+    font-weight: bold;
+    font-size: 50px;
+}
+
+.contactform {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contactform input,
+.contactform textarea {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.486);
+  margin-bottom: 10px;
+  border-radius: 20px;
+}
+
+.contactform button {
+  width: 200px;
+  align-self: center;
+  background-color: #B28756;
+  color: white;
+  border: none;
+  padding: 15px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 40px;
+}
+
+.contactform button:hover {
+  background-color: #8f623d;
+}
+
+footer .sectionbody {
+    display: flex;
+    color: white;
+}
+
+footer .iconesfooter {
+    width: 70%;
+}
+
+footer .social {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    overflow: hidden;
+}
+
+footer .social a {
+    background-color: #bebebe; /* combina com o tema */
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    transition: 0.3s ease;
+    overflow: hidden;
+}
+
+footer .social a img {
+    width: 18px;
+    height: 18px;
+}
+
+footer .social a:hover {
+    background-color: #d19a6d;
+    transform: scale(1.1);
+}
+
+footer .msgfooter p{
+    color: #999;
+    text-align: left;
+    margin-bottom: 24px;
+}
+
+footer .sectionbody{
+    border-bottom: 2px solid rgb(255, 255, 255);
+    background-color: black;
+}
+
+@media (max-width: 880px) {
+  .menumobile {
+    display: block;
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    cursor: pointer;
+  }
+
+  header .menu ul {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100px;
+    right: 0;
+    width: 50%;
+    height: 91%;
+    background-color: #000000be;
+    text-align: center;
+    z-index: 999;
+    font-size:24px;
+  }
+
+  header .menu ul.active {
+    display: flex;
+  }
+
+  header .menu ul li {
+    padding: 15px 0;
+    border-bottom: 1px solid #222;
+    margin-left: 50px;
+    margin-top: 20px;
+  }
+
+  header .menumobile img {
+        height: 80px;
+        width: 80px;
+        overflow: hidden;
+    }
+
+  header a {
+    height: auto;
+    border: none;
+    overflow: hidden;
+  }
+
+  header .menu ul li a:hover {
+    border: none;
+    color: #B28756;
+  }
+
+  .aboutus {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .aboutus .conteudo1 {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+
+  .sectionservices {
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 91%;
+    margin-left: 30px;
+
+
+  }
+
+  .sectionservices .service2 {
+    border-right: 1px solid #999;
+    }
+
+    .sectionbody .pessoas {
+    max-width: 800px;
+    margin-left: 10px;
+    }
+
+    .empresas {
+        flex-wrap: wrap;
+    }
+
+    .tabela {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin: 0px 35px;
+    }
+
+    .flex {
+        flex-direction: column;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .flex .livros2 {
+        max-width: 700px;
+    }
+}
+
+
+@media (max-width: 450px) {
+  .menumobile {
+    display: block;
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    cursor: pointer;
+    
+  }
+
+  header .menu ul {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100px;
+    right: 0;
+    width: 50%;
+    height: 88%;
+    background-color: #000000d5;
+    text-align: center;
+    z-index: 999;
+    font-size:15px;
+  }
+
+  header .menu ul.active {
+    display: flex;
+  }
+
+  header .menu ul li {
+    padding: 15px 0;
+    border: none;
+    margin-left: 20px;
+    margin-top: 20px;
+    overflow: hidden;
+  }
+
+  header .menumobile img {
+        height: 80px;
+        width: 80px;
+        overflow: hidden;
+    }
+
+  header a {
+    height: auto;
+    border: none;
+    overflow: hidden;
+  }
+
+  header .menu ul li a:hover {
+    border: none;
+    color: #B28756;
+  }
+
+  .banner .conteudoslide1 h1 {
+    font-size: 34px;
+  }
+
+  .banner .conteudoslide1 h2 {
+    font-size: 16px;
+  }
+
+  .aboutus {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .aboutus .conteudo1 {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+
+  .aboutus .conteudo2 {
+    display: flex;
+    justify-content: center;
+  }
+
+  .aboutus .conteudo2 img {
+    width: 340px;
+
+  }
+
+  .sectionservices {
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 91%;
+    margin-left: 30px;
+
+
+  }
+
+  .sectionservices .service1, .sectionservices .service2, .sectionservices .service3, .sectionservices .service4 {
+    border: none;
+  }
+
+  .sectionservices .service2, .service1, .service3 {
+    border: none;
+    }
+
+
+
+
+
+.linkprojects {
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+  }
+
+  .linkprojects ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .linkprojects ul li {
+    width: 100%;
+    border-left: none;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .linkprojects ul li:last-child {
+    border-bottom: none;
+  }
+    .sectionbody .pessoas {
+    max-width: 800px;
+    flex-wrap: wrap;
+    margin-left: 10px;
+    }
+
+    .empresas {
+        flex-wrap: wrap;
+    }
+
+    .tabela {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin: 0 auto;
+    }
+
+    .flex {
+        flex-direction: column;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .flex .livros img {
+        width: 200px;
+    }
+
+    .flex .livros2 {
+        max-width: 350px;
+    }
+
+    .form {
+        max-width: 350px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-left: 20px;
+    }
+
+    footer .sectionbody {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    footer .icones, .msgfooter{
+        margin-left: 20px;
+        margin-bottom: 20px;
+    }
+
+    .logo {
+        margin-left: 20px;
+    }
+}
